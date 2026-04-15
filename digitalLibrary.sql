@@ -48,19 +48,19 @@ INSERT INTO Students (name, email, phone, join_date) VALUES
 
  Create table IssuedBooks(isid int AUTO_INCREMENT PRIMARY KEY, bid INT NOT NULL, sid INT NOT NULL, issued_date DATE NOT NULL, return_date DATE, FOREIGN KEY (bid) REFERENCES Books(bid), FOREIGN KEY (sid) REFERENCES Students(sid));
 INSERT INTO IssuedBooks (bid, sid, issued_date, return_date) VALUES
-(1, 1, '2026-03-10', '2026-03-20'),  -- returned (within time)
-(2, 2, '2026-03-01', NULL),          -- overdue
-(3, 3, '2026-03-25', NULL),          -- not overdue
-(4, 4, '2026-02-15', NULL),          -- overdue
-(5, 5, '2026-03-05', '2026-03-25'),  -- returned (late)
-(6, 6, '2026-03-28', NULL),          -- recent
-(7, 7, '2026-02-20', NULL),          -- overdue
-(8, 8, '2026-03-12', '2026-03-18'),  -- returned (within time)
-(9, 9, '2026-01-30', NULL),          -- overdue
-(10, 10, '2026-03-30', NULL),        -- recent
-(11, 11, '2026-03-02', NULL),        -- overdue
-(12, 12, '2026-03-15', '2026-03-22'),-- returned
-(1, 13, '2026-02-10', NULL);         -- overdue
+(1, 1, '2026-03-10', '2026-03-20'),  
+(2, 2, '2026-03-01', NULL),          
+(3, 3, '2026-03-25', NULL),          
+(4, 4, '2026-02-15', NULL),          
+(5, 5, '2026-03-05', '2026-03-25'),  
+(6, 6, '2026-03-28', NULL),          
+(7, 7, '2026-02-20', NULL),          
+(8, 8, '2026-03-12', '2026-03-18'),  
+(9, 9, '2026-01-30', NULL),          
+(10, 10, '2026-03-30', NULL),        
+(11, 11, '2026-03-02', NULL),        
+(12, 12, '2026-03-15', '2026-03-22'),
+(1, 13, '2026-02-10', NULL);         
 
 
 --2.	Overdue Logic: Write a query to find all students who haven't returned a book where the IssueDate was more than 14 days ago and ReturnDate is NULL.
